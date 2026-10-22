@@ -50,7 +50,7 @@ pip install -r requirements.txt
 
 You also need **ffmpeg** on your PATH (Whisper uses it to decode audio):
 
-- Windows: `choco install ffmpeg` (or download from ffmpeg.org)
+- Windows: `choco install ffmpeg` (or download from ffmpeg.org) winget install --id Gyan.FFmpeg.Shared -e
 - macOS: `brew install ffmpeg`
 - Linux: `sudo apt install ffmpeg`
 
